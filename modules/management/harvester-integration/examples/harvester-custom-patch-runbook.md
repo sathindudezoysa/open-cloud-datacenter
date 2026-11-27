@@ -114,6 +114,8 @@ Checkout repository has the capability of changing the harvester cluster control
 
 > Note: If you are patching a Harvester extension, follow its image build steps and build the custom image. Before building the ISO, update the extension chart's image reference (repository and tag) to that custom image so the packaged chart deploys it instead of the original controller image.
 
+> For a live cluster-only override of the Harvester Load Balancer image through the `harvester` ManagedChart, see the [Live Managed Chart Patch Runbook](harvester-live-managed-chart-patch-runbook.md). This does not rebuild the ISO and may be replaced by a later upgrade.
+
 ### Step 3: Register your patch`in`package/upgrade_matrix.yaml`
 
 Open `package/upgrade_matrix.yaml` and add `v1.x.x-patch1` at the top of the `versions` list so `scripts/version` can resolve `MIN_UPGRADABLE_VERSION`
